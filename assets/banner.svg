@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <!-- Gradient backgrounds -->
@@ -21,13 +22,13 @@
     <!-- Animated gradient for flowing effect -->
     <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.3">
-        <animate attributeName="offset" values="-1;1;1" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="offset" values="0;0.5;0" dur="4s" repeatCount="indefinite"/>
       </stop>
       <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.5">
-        <animate attributeName="offset" values="-0.5;1.5;1.5" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="offset" values="0.2;0.8;0.2" dur="4s" repeatCount="indefinite"/>
       </stop>
       <stop offset="100%" style="stop-color:#f78166;stop-opacity:0.3">
-        <animate attributeName="offset" values="0;2;2" dur="4s" repeatCount="indefinite"/>
+        <animate attributeName="offset" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
     
@@ -167,13 +168,13 @@
   
   <!-- Main title - FOREGROUND -->
   <text x="600" y="130" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
-        font-size="48" font-weight="700" fill="url(#titleGradient)" filter="url(#glow)">
-    Awesome Skills Matrix & Competency Tracking
+        font-size="42" font-weight="700" fill="url(#titleGradient)" filter="url(#glow)">
+    Awesome Skills Matrix &amp; Competency Tracking
   </text>
   
   <!-- Subtitle - FOREGROUND -->
-  <text x="600" y="185" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
-        font-size="20" font-weight="400" fill="url(#subtitleGradient)">
+  <text x="600" y="182" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
+        font-size="18" font-weight="400" fill="url(#subtitleGradient)">
     📊 SaaS Platforms • 🔓 Open-Source Projects • 🎯 Skills Ontologies • 📈 Career Ladders • 🚀 Upskilling Pathways
   </text>
   
@@ -187,7 +188,7 @@
   <!-- Bottom tagline -->
   <text x="600" y="235" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
         font-size="14" font-weight="500" fill="#6e7681">
-    Curated for People Ops • L&D Architects • Engineering Managers • HR Technologists
+    Curated for People Ops • L&amp;D Architects • Engineering Managers • HR Technologists
   </text>
   
   <!-- Small animated dots at bottom -->
