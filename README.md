@@ -77,7 +77,7 @@ The **Skills Matrix & Competency Tracking** market (part of the broader Talent I
 
 ## Open-Source GitHub Projects 🔓
 
-| Stars | Project | Description | Language | License |
+| GitHub_Stars | Project | Description | Language | License |
 |-------|---------|-------------|----------|---------|
 | [![Stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers) | **[Moodle](https://github.com/moodle/moodle)** | World's leading open-source LMS featuring native Competency Frameworks, learning plan templates, evidence-based skill sign-offs, and Open Badges. | PHP | GPL-3.0 |
 | [![Stars](https://img.shields.io/github/stars/openedx/edx-platform?style=social&color=white)](https://github.com/openedx/edx-platform/stargazers) | **[Open edX](https://github.com/openedx/edx-platform)** | Enterprise-grade open-source learning platform powering large-scale corporate academies, skill pathways, and verifiable micro-credentials. | Python | AGPL-3.0 |
@@ -154,4 +154,4 @@ Your support helps maintain and expand this resource for the HR tech, People Ops
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Pricing, free tiers, and company metrics are based on publicly available information (2024–2025 estimates) and may change. Always verify with vendors before procurement decisions.
-- Open-source project stars and activity levels are snapshots; check repos for current status.
+- Open-source project GitHub_Stars and activity levels are snapshots; check repos for current status.
